@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/brand">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/brand"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView style="@style/Header" android:text="KAJY FRAIS DE TRANSFERT" android:textSize="12sp" />
+                <TextView style="@style/Header" android:text="Airtel Money → MVola" android:textSize="22sp" android:textStyle="bold" />
+                <TextView style="@style/Header" android:text="Fantaro ny montant tokony hosoratanao rehefa handefa." android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Panel">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false">
+
+                    <TextView android:id="@+id/modeHave" style="@style/Segment" android:text="@string/mode_have" />
+                    <TextView android:id="@+id/modeSend" style="@style/Segment" android:text="@string/mode_send" />
+                </LinearLayout>
+
+                <TextView android:id="@+id/label" style="@style/Kicker" android:layout_marginTop="14dp" />
+
+                <EditText
+                    android:id="@+id/amount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/field"
+                    android:digits="0123456789 "
+                    android:hint="Ohatra: 46 799"
+                    android:importantForAutofill="no"
+                    android:inputType="number"
+                    android:maxLength="11"
+                    android:padding="14dp"
+                    android:textColor="@color/fg"
+                    android:textColorHint="@color/muted"
+                    android:textSize="26sp"
+                    android:typeface="monospace" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Panel">
+
+                <TextView
+                    android:id="@+id/message"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center" />
+
+                <LinearLayout
+                    android:id="@+id/details"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView android:id="@+id/kicker" style="@style/Kicker" />
+
+                    <TextView
+                        android:id="@+id/hero"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent"
+                        android:textSize="38sp"
+                        android:textStyle="bold"
+                        android:typeface="monospace" />
+
+                    <LinearLayout style="@style/Line">
+                        <TextView android:id="@+id/firstLabel" style="@style/Name" />
+                        <TextView android:id="@+id/firstValue" style="@style/Value" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/Line">
+                        <TextView style="@style/Name" android:text="Frais" />
+                        <TextView android:id="@+id/feeValue" style="@style/Value" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/Line">
+                        <TextView android:id="@+id/totalLabel" style="@style/Name" />
+                        <TextView android:id="@+id/totalValue" style="@style/Value" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/note"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textColor="@color/warn" />
+
+                    <Button
+                        android:id="@+id/copy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:backgroundTint="@color/brand"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Panel">
+
+                <TextView style="@style/Kicker" android:text="FRAIS MANKANY MVOLA" />
+
+                <LinearLayout
+                    android:id="@+id/ladder"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="16dp"
+                android:text="Montant ambany indrindra: 100 Ar. Fetra ambony isaky ny transfert: 50 000 Ar. Hamarino amin\'ny Airtel raha misy fiovana."
+                android:textColor="@color/muted"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
